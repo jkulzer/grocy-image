@@ -9,7 +9,7 @@ RUN apk add --no-cache curl unzip \
  && mkdir /app && unzip -q /tmp/grocy.zip -d /app \
  && chmod -R go-w,a+rX /app
 
-FROM dunglas/frankenphp:1-php8.5-alpine@sha256:2423ae33ccb78af1e83e4815b5776b59e61af1000a5bb707c2cd8b84103e853d
+FROM dunglas/frankenphp:1-php8.5-alpine@sha256:c249f279255f4d49742e4cce05e0b6e47e09e4df6ff4beaf593d0e7d28c7a61c
 RUN install-php-extensions gd intl opcache \
  && setcap -r /usr/local/bin/frankenphp
 COPY Caddyfile /etc/frankenphp/Caddyfile
