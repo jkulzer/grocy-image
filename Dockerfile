@@ -1,4 +1,4 @@
-FROM alpine:3.22@sha256:49340b346798875b5592e5d420241f2f9cfba5f47e62ebb1446a1b34734e898f AS fetch
+FROM alpine:3.25@sha256:69447917796609cfd4bc55d0e4989e311549510ca3c5ee4eb768e25dce5f78bc AS fetch
 # renovate: datasource=github-release-attachments depName=grocy/grocy
 ARG GROCY_VERSION=v4.7.1
 ARG GROCY_SHA256=c4a10e96ed76664baf465e9b27dc7a31aa08c0e3ad876afdfae4f1ff9ab2fc19
