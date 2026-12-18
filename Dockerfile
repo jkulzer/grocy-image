@@ -1,7 +1,7 @@
 FROM alpine:3.22@sha256:49340b346798875b5592e5d420241f2f9cfba5f47e62ebb1446a1b34734e898f AS fetch
 # renovate: datasource=github-release-attachments depName=grocy/grocy
-ARG GROCY_VERSION=v4.7.1
-ARG GROCY_SHA256=c4a10e96ed76664baf465e9b27dc7a31aa08c0e3ad876afdfae4f1ff9ab2fc19
+ARG GROCY_VERSION=v4.8.0
+ARG GROCY_SHA256=3dab73e239bbd452a1be6bbb0d1c7a1c866936f12e686a5c67077d5306c619e1
 RUN apk add --no-cache curl unzip \
  && curl -fsSL -o /tmp/grocy.zip \
       "https://github.com/grocy/grocy/releases/download/${GROCY_VERSION}/grocy_${GROCY_VERSION#v}.zip" \
